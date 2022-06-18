@@ -1,1 +1,2 @@
-Welcome to the AivenBrown wiki!
+
+不好意思，此区块必须存在，请去其它位置参观
