@@ -3,7 +3,7 @@
 
 
 THIS PAGE IS MADE BY "AivenBrown(In china)"
-                     B站的[shuangshuangyui]
+                     B站的[shuangshuangyui(现在改名为AivenBrown_2)]
 和
 [AivenBrown]
 
